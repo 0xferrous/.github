@@ -2,7 +2,7 @@
 
 A list of all non-fork repositories under the `0xferrous` GitHub account, sorted by recent GitHub activity. Each row shows the repo, its GitHub description, and a human-readable last updated time.
 
-Last generated: 2026-11-28 17:25:57Z
+Last generated: 2026-11-29 17:31:03Z
 
 ## Repositories
 
@@ -26,7 +26,7 @@ Last generated: 2026-11-28 17:25:57Z
 | [univ4-erc7399-flash-loan](https://github.com/0xferrous/univ4-erc7399-flash-loan) | ERC 7399 flash loan wrapper for Uniswap v4 | 5 months ago |
 | [cctp](https://github.com/0xferrous/cctp) | CLI for Circle CCTP transfers with EVM burn claim bridge attestation and re attestation support | 5 months ago |
 | [dbuz](https://github.com/0xferrous/dbuz) | Terminal UI for exploring debugging and interacting with D Bus services | 6 months ago |
-| [ghmd](https://github.com/0xferrous/ghmd) | GitHub flavored Markdown to HTML renderer with TOC syntax highlighting Mermaid and footnotes | 6 months ago |
+| [ghmd](https://github.com/0xferrous/ghmd) | GitHub flavored Markdown to HTML renderer with TOC syntax highlighting Mermaid and footnotes | 7 months ago |
 | [frcat](https://github.com/0xferrous/frcat) | Inspect Frame signer files and extract keys from local data | 7 months ago |
 | [diffie.nvim](https://github.com/0xferrous/diffie.nvim) | No description | 7 months ago |
 | [frs-nvim](https://github.com/0xferrous/frs-nvim) | No description | 8 months ago |
