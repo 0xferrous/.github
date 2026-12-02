@@ -2,7 +2,7 @@
 
 A list of all non-fork repositories under the `0xferrous` GitHub account, sorted by recent GitHub activity. Each row shows the repo, its GitHub description, and a human-readable last updated time.
 
-Last generated: 2026-11-30 22:11:21Z
+Last generated: 2026-12-02 06:41:20Z
 
 ## Repositories
 
@@ -13,14 +13,14 @@ Last generated: 2026-11-30 22:11:21Z
 | [0xferrous.github.io](https://github.com/0xferrous/0xferrous.github.io) | No description | 2 weeks ago |
 | [my-nix](https://github.com/0xferrous/my-nix) | My public nix config with some reusable modules | 2 weeks ago |
 | [CodexBar-flake](https://github.com/0xferrous/CodexBar-flake) | Nix flake packaging the Linux CodexBar CLI with automated updates from upstream GitHub releases | 3 weeks ago |
-| [warren](https://github.com/0xferrous/warren) | No description | 4 weeks ago |
+| [warren](https://github.com/0xferrous/warren) | No description | a month ago |
 | [agent-box](https://github.com/0xferrous/agent-box) | Sandboxed containers for AI coding agents with disposable Git Jujutsu workspaces | a month ago |
 | [ash](https://github.com/0xferrous/ash) | ash is a CLI for spawning attaching to suspending resuming mounting into and deleting NixOS agent VMs through virtle | a month ago |
-| [drydock](https://github.com/0xferrous/drydock) | No description | a month ago |
+| [drydock](https://github.com/0xferrous/drydock) | No description | 2 months ago |
 | [plankevm-flake](https://github.com/0xferrous/plankevm-flake) | Flake for plankc nightly and stable releases | 2 months ago |
 | [agent-stuff](https://github.com/0xferrous/agent-stuff) | No description | 2 months ago |
 | [pi-near-ai](https://github.com/0xferrous/pi-near-ai) | a pi provider plugin to access near ai's private inference | 2 months ago |
-| [promptus](https://github.com/0xferrous/promptus) | No description | 3 months ago |
+| [promptus](https://github.com/0xferrous/promptus) | No description | 4 months ago |
 | [trace](https://github.com/0xferrous/trace) | Interactive traces for foundry | 4 months ago |
 | [ethx](https://github.com/0xferrous/ethx) | Experimental Ethereum CLI built on Foundry and Alloy with cast send like transaction sending and extensible smart account support | 5 months ago |
 | [univ4-erc7399-flash-loan](https://github.com/0xferrous/univ4-erc7399-flash-loan) | ERC 7399 flash loan wrapper for Uniswap v4 | 5 months ago |
