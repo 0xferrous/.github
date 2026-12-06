@@ -2,7 +2,7 @@
 
 A list of all non-fork repositories under the `0xferrous` GitHub account, sorted by recent GitHub activity. Each row shows the repo, its GitHub description, and a human-readable last updated time.
 
-Last generated: 2026-12-05 17:50:27Z
+Last generated: 2026-12-06 17:43:52Z
 
 ## Repositories
 
@@ -12,7 +12,7 @@ Last generated: 2026-12-05 17:50:27Z
 | [jj-conflict.nvim](https://github.com/0xferrous/jj-conflict.nvim) | Neovim plugin for highlighting and resolving Jujutsu jj file conflicts with multi sided conflict support | 2 weeks ago |
 | [0xferrous.github.io](https://github.com/0xferrous/0xferrous.github.io) | No description | 3 weeks ago |
 | [my-nix](https://github.com/0xferrous/my-nix) | My public nix config with some reusable modules | 3 weeks ago |
-| [CodexBar-flake](https://github.com/0xferrous/CodexBar-flake) | Nix flake packaging the Linux CodexBar CLI with automated updates from upstream GitHub releases | 4 weeks ago |
+| [CodexBar-flake](https://github.com/0xferrous/CodexBar-flake) | Nix flake packaging the Linux CodexBar CLI with automated updates from upstream GitHub releases | a month ago |
 | [warren](https://github.com/0xferrous/warren) | No description | a month ago |
 | [agent-box](https://github.com/0xferrous/agent-box) | Sandboxed containers for AI coding agents with disposable Git Jujutsu workspaces | a month ago |
 | [ash](https://github.com/0xferrous/ash) | ash is a CLI for spawning attaching to suspending resuming mounting into and deleting NixOS agent VMs through virtle | a month ago |
@@ -30,7 +30,7 @@ Last generated: 2026-12-05 17:50:27Z
 | [frcat](https://github.com/0xferrous/frcat) | Inspect Frame signer files and extract keys from local data | 7 months ago |
 | [diffie.nvim](https://github.com/0xferrous/diffie.nvim) | No description | 8 months ago |
 | [frs-nvim](https://github.com/0xferrous/frs-nvim) | No description | 8 months ago |
-| [wispd](https://github.com/0xferrous/wispd) | A Wayland notification daemon implementing org freedesktop Notifications with a layer shell popup UI and debug tooling | 8 months ago |
+| [wispd](https://github.com/0xferrous/wispd) | A Wayland notification daemon implementing org freedesktop Notifications with a layer shell popup UI and debug tooling | 9 months ago |
 | [agent-box.nu](https://github.com/0xferrous/agent-box.nu) | No description | 9 months ago |
 | [fzf-keys](https://github.com/0xferrous/fzf-keys) | Search through keybinds from various programs using fzf | 10 months ago |
 | [evm-asm](https://github.com/0xferrous/evm-asm) | compile time evm assembly | 10 months ago |
