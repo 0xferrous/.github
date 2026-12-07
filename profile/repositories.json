@@ -3,7 +3,7 @@
     "name": "ansi.nvim",
     "url": "https://github.com/0xferrous/ansi.nvim",
     "description": "A Neovim plugin that renders ANSI color escape codes as actual colors in buffers using concealer.",
-    "updatedAt": "2026-11-19T20:59:03Z"
+    "updatedAt": "2026-12-07T16:11:57Z"
   },
   {
     "name": "jj-conflict.nvim",
