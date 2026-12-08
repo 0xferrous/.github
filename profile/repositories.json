@@ -1,5 +1,11 @@
 [
   {
+    "name": "agent-box",
+    "url": "https://github.com/0xferrous/agent-box",
+    "description": " Sandboxed containers for AI coding agents with disposable Git/Jujutsu workspaces",
+    "updatedAt": "2026-12-08T17:35:14Z"
+  },
+  {
     "name": "ansi.nvim",
     "url": "https://github.com/0xferrous/ansi.nvim",
     "description": "A Neovim plugin that renders ANSI color escape codes as actual colors in buffers using concealer.",
@@ -34,12 +40,6 @@
     "url": "https://github.com/0xferrous/warren",
     "description": "",
     "updatedAt": "2026-11-02T06:06:55Z"
-  },
-  {
-    "name": "agent-box",
-    "url": "https://github.com/0xferrous/agent-box",
-    "description": " Sandboxed containers for AI coding agents with disposable Git/Jujutsu workspaces",
-    "updatedAt": "2026-10-30T01:44:17Z"
   },
   {
     "name": "ash",
