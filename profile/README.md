@@ -2,7 +2,7 @@
 
 A list of all non-fork repositories under the `0xferrous` GitHub account, sorted by recent GitHub activity. Each row shows the repo, its GitHub description, and a human-readable last updated time.
 
-Last generated: 2026-12-16 19:21:28Z
+Last generated: 2026-12-17 15:40:57Z
 
 ## Repositories
 
@@ -10,11 +10,11 @@ Last generated: 2026-12-16 19:21:28Z
 | --- | --- | --- |
 | [agent-box](https://github.com/0xferrous/agent-box) | Sandboxed containers for AI coding agents with disposable Git Jujutsu workspaces | a week ago |
 | [ansi.nvim](https://github.com/0xferrous/ansi.nvim) | A Neovim plugin that renders ANSI color escape codes as actual colors in buffers using concealer | a week ago |
-| [jj-conflict.nvim](https://github.com/0xferrous/jj-conflict.nvim) | Neovim plugin for highlighting and resolving Jujutsu jj file conflicts with multi sided conflict support | 3 weeks ago |
+| [jj-conflict.nvim](https://github.com/0xferrous/jj-conflict.nvim) | Neovim plugin for highlighting and resolving Jujutsu jj file conflicts with multi sided conflict support | 4 weeks ago |
 | [0xferrous.github.io](https://github.com/0xferrous/0xferrous.github.io) | No description | a month ago |
 | [my-nix](https://github.com/0xferrous/my-nix) | My public nix config with some reusable modules | a month ago |
 | [CodexBar-flake](https://github.com/0xferrous/CodexBar-flake) | Nix flake packaging the Linux CodexBar CLI with automated updates from upstream GitHub releases | a month ago |
-| [warren](https://github.com/0xferrous/warren) | No description | a month ago |
+| [warren](https://github.com/0xferrous/warren) | No description | 2 months ago |
 | [ash](https://github.com/0xferrous/ash) | ash is a CLI for spawning attaching to suspending resuming mounting into and deleting NixOS agent VMs through virtle | 2 months ago |
 | [drydock](https://github.com/0xferrous/drydock) | No description | 2 months ago |
 | [plankevm-flake](https://github.com/0xferrous/plankevm-flake) | Flake for plankc nightly and stable releases | 2 months ago |
