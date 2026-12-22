@@ -2,7 +2,7 @@
 
 A list of all non-fork repositories under the `0xferrous` GitHub account, sorted by recent GitHub activity. Each row shows the repo, its GitHub description, and a human-readable last updated time.
 
-Last generated: 2026-12-21 18:44:52Z
+Last generated: 2026-12-22 16:32:53Z
 
 ## Repositories
 
@@ -13,7 +13,7 @@ Last generated: 2026-12-21 18:44:52Z
 | [jj-conflict.nvim](https://github.com/0xferrous/jj-conflict.nvim) | Neovim plugin for highlighting and resolving Jujutsu jj file conflicts with multi sided conflict support | a month ago |
 | [0xferrous.github.io](https://github.com/0xferrous/0xferrous.github.io) | No description | a month ago |
 | [my-nix](https://github.com/0xferrous/my-nix) | My public nix config with some reusable modules | a month ago |
-| [CodexBar-flake](https://github.com/0xferrous/CodexBar-flake) | Nix flake packaging the Linux CodexBar CLI with automated updates from upstream GitHub releases | a month ago |
+| [CodexBar-flake](https://github.com/0xferrous/CodexBar-flake) | Nix flake packaging the Linux CodexBar CLI with automated updates from upstream GitHub releases | 2 months ago |
 | [warren](https://github.com/0xferrous/warren) | No description | 2 months ago |
 | [ash](https://github.com/0xferrous/ash) | ash is a CLI for spawning attaching to suspending resuming mounting into and deleting NixOS agent VMs through virtle | 2 months ago |
 | [drydock](https://github.com/0xferrous/drydock) | No description | 2 months ago |
