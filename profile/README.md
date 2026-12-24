@@ -2,7 +2,7 @@
 
 A list of all non-fork repositories under the `0xferrous` GitHub account, sorted by recent GitHub activity. Each row shows the repo, its GitHub description, and a human-readable last updated time.
 
-Last generated: 2026-12-23 16:24:29Z
+Last generated: 2026-12-24 16:13:31Z
 
 ## Repositories
 
@@ -33,7 +33,7 @@ Last generated: 2026-12-23 16:24:29Z
 | [wispd](https://github.com/0xferrous/wispd) | A Wayland notification daemon implementing org freedesktop Notifications with a layer shell popup UI and debug tooling | 9 months ago |
 | [agent-box.nu](https://github.com/0xferrous/agent-box.nu) | No description | 10 months ago |
 | [fzf-keys](https://github.com/0xferrous/fzf-keys) | Search through keybinds from various programs using fzf | 11 months ago |
-| [evm-asm](https://github.com/0xferrous/evm-asm) | compile time evm assembly | 11 months ago |
+| [evm-asm](https://github.com/0xferrous/evm-asm) | compile time evm assembly | a year ago |
 | [eth.nvim](https://github.com/0xferrous/eth.nvim) | A Neovim plugin for navigating Ethereum addresses and transaction hashes to various block explorers | a year ago |
 | [struct-storage-layout](https://github.com/0xferrous/struct-storage-layout) | No description | a year ago |
 | [clap_complete_all](https://github.com/0xferrous/clap_complete_all) | No description | a year ago |
