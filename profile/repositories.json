@@ -1,5 +1,11 @@
 [
   {
+    "name": "pi-near-ai",
+    "url": "https://github.com/0xferrous/pi-near-ai",
+    "description": "a pi provider plugin to access near..ai's private inference  ",
+    "updatedAt": "2026-12-24T19:15:47Z"
+  },
+  {
     "name": "agent-box",
     "url": "https://github.com/0xferrous/agent-box",
     "description": " Sandboxed containers for AI coding agents with disposable Git/Jujutsu workspaces",
@@ -64,12 +70,6 @@
     "url": "https://github.com/0xferrous/agent-stuff",
     "description": "",
     "updatedAt": "2026-10-02T07:04:03Z"
-  },
-  {
-    "name": "pi-near-ai",
-    "url": "https://github.com/0xferrous/pi-near-ai",
-    "description": "a pi provider plugin to access near..ai's private inference  ",
-    "updatedAt": "2026-09-26T04:53:08Z"
   },
   {
     "name": "promptus",

@@ -2,12 +2,13 @@
 
 A list of all non-fork repositories under the `0xferrous` GitHub account, sorted by recent GitHub activity. Each row shows the repo, its GitHub description, and a human-readable last updated time.
 
-Last generated: 2026-12-24 16:13:31Z
+Last generated: 2026-12-25 16:22:03Z
 
 ## Repositories
 
 | Repository | Description | Last updated |
 | --- | --- | --- |
+| [pi-near-ai](https://github.com/0xferrous/pi-near-ai) | a pi provider plugin to access near ai's private inference | 21 hours ago |
 | [agent-box](https://github.com/0xferrous/agent-box) | Sandboxed containers for AI coding agents with disposable Git Jujutsu workspaces | 2 weeks ago |
 | [ansi.nvim](https://github.com/0xferrous/ansi.nvim) | A Neovim plugin that renders ANSI color escape codes as actual colors in buffers using concealer | 2 weeks ago |
 | [jj-conflict.nvim](https://github.com/0xferrous/jj-conflict.nvim) | Neovim plugin for highlighting and resolving Jujutsu jj file conflicts with multi sided conflict support | a month ago |
@@ -19,7 +20,6 @@ Last generated: 2026-12-24 16:13:31Z
 | [drydock](https://github.com/0xferrous/drydock) | No description | 2 months ago |
 | [plankevm-flake](https://github.com/0xferrous/plankevm-flake) | Flake for plankc nightly and stable releases | 2 months ago |
 | [agent-stuff](https://github.com/0xferrous/agent-stuff) | No description | 2 months ago |
-| [pi-near-ai](https://github.com/0xferrous/pi-near-ai) | a pi provider plugin to access near ai's private inference | 2 months ago |
 | [promptus](https://github.com/0xferrous/promptus) | No description | 4 months ago |
 | [trace](https://github.com/0xferrous/trace) | Interactive traces for foundry | 5 months ago |
 | [ethx](https://github.com/0xferrous/ethx) | Experimental Ethereum CLI built on Foundry and Alloy with cast send like transaction sending and extensible smart account support | 6 months ago |
@@ -32,7 +32,7 @@ Last generated: 2026-12-24 16:13:31Z
 | [frs-nvim](https://github.com/0xferrous/frs-nvim) | No description | 9 months ago |
 | [wispd](https://github.com/0xferrous/wispd) | A Wayland notification daemon implementing org freedesktop Notifications with a layer shell popup UI and debug tooling | 9 months ago |
 | [agent-box.nu](https://github.com/0xferrous/agent-box.nu) | No description | 10 months ago |
-| [fzf-keys](https://github.com/0xferrous/fzf-keys) | Search through keybinds from various programs using fzf | 11 months ago |
+| [fzf-keys](https://github.com/0xferrous/fzf-keys) | Search through keybinds from various programs using fzf | a year ago |
 | [evm-asm](https://github.com/0xferrous/evm-asm) | compile time evm assembly | a year ago |
 | [eth.nvim](https://github.com/0xferrous/eth.nvim) | A Neovim plugin for navigating Ethereum addresses and transaction hashes to various block explorers | a year ago |
 | [struct-storage-layout](https://github.com/0xferrous/struct-storage-layout) | No description | a year ago |
