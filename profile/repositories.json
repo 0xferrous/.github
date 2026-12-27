@@ -1,5 +1,17 @@
 [
   {
+    "name": "ferix-cache",
+    "url": "https://github.com/0xferrous/ferix-cache",
+    "description": "",
+    "updatedAt": "2026-12-27T13:57:21Z"
+  },
+  {
+    "name": "windows-vm.nix",
+    "url": "https://github.com/0xferrous/windows-vm.nix",
+    "description": "",
+    "updatedAt": "2026-12-27T07:11:19Z"
+  },
+  {
     "name": "pi-near-ai",
     "url": "https://github.com/0xferrous/pi-near-ai",
     "description": "a pi provider plugin to access near..ai's private inference  ",
