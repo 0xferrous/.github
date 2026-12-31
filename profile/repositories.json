@@ -1,5 +1,17 @@
 [
   {
+    "name": "ansi.nvim",
+    "url": "https://github.com/0xferrous/ansi.nvim",
+    "description": "A Neovim plugin that renders ANSI color escape codes as actual colors in buffers using concealer.",
+    "updatedAt": "2026-12-31T05:19:11Z"
+  },
+  {
+    "name": "dbuz",
+    "url": "https://github.com/0xferrous/dbuz",
+    "description": "Terminal UI for exploring, debugging, and interacting with D-Bus services.",
+    "updatedAt": "2026-12-31T00:05:07Z"
+  },
+  {
     "name": "ferix-cache",
     "url": "https://github.com/0xferrous/ferix-cache",
     "description": "",
@@ -22,12 +34,6 @@
     "url": "https://github.com/0xferrous/agent-box",
     "description": " Sandboxed containers for AI coding agents with disposable Git/Jujutsu workspaces",
     "updatedAt": "2026-12-08T17:35:14Z"
-  },
-  {
-    "name": "ansi.nvim",
-    "url": "https://github.com/0xferrous/ansi.nvim",
-    "description": "A Neovim plugin that renders ANSI color escape codes as actual colors in buffers using concealer.",
-    "updatedAt": "2026-12-07T16:11:57Z"
   },
   {
     "name": "jj-conflict.nvim",
@@ -112,12 +118,6 @@
     "url": "https://github.com/0xferrous/cctp",
     "description": "CLI for Circle CCTP transfers with EVM burn, claim, bridge, attestation,  and re-attestation support.",
     "updatedAt": "2026-06-03T03:09:31Z"
-  },
-  {
-    "name": "dbuz",
-    "url": "https://github.com/0xferrous/dbuz",
-    "description": "Terminal UI for exploring, debugging, and interacting with D-Bus services.",
-    "updatedAt": "2026-05-07T14:47:32Z"
   },
   {
     "name": "ghmd",
